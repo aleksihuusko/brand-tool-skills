@@ -1,0 +1,11 @@
+{
+  "name": "brand-tool-skills",
+  "version": "0.1.0",
+  "description": "Skills for building brand tools: small web apps that let a team make on-brand assets themselves.",
+  "author": {
+    "name": "Aleksi Huusko"
+  },
+  "repository": "https://github.com/aleksihuusko/brand-tool-skills",
+  "license": "MIT",
+  "keywords": ["brand", "design", "generator", "creative-tools"]
+}
