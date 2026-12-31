@@ -23,15 +23,15 @@ You need a `TOOL.md` naming one job: "Square social tiles from a headline and a 
 
 If the request already gives the output and the inputs, write the brief yourself, fill gaps with sensible defaults, show the user the job in one sentence, and continue. If it doesn't, call `shape-brand-tool`. Short version: ask one round of numbered questions, each with a recommended answer.
 
-## 3. Choose the shape
+## 3. Start from Toolcraft
 
-Pick the simplest that does the job:
+Build every new brand tool on **Toolcraft**, a starter app that brings the canvas, controls panel, undo and checks. Read [TOOLCRAFT.md](TOOLCRAFT.md) and follow it: it has the setup command and the settings that keep the brand locked.
 
-- **One HTML file, written by hand**: text, images, SVG and 2D canvas. Needs no terminal.
-- **One HTML file, bundled**: a source folder and a small build script that puts scripts, fonts, logos and models into a single file. For libraries, 3D, or code reused from the brand's own project.
-- **An app folder**: for video, a timeline or a large set of controls. Read [TOOLCRAFT.md](TOOLCRAFT.md) for a starter.
+Build one self-contained HTML file instead only when there is no terminal or Node.js, the install fails, or the user asks for a single file. Tell the user which reason applied.
 
-The first two open with a double-click, work offline and can be emailed.
+An existing tool stays on whatever it was built with, unless the user asks to move it.
+
+Done when the starter runs and the user has its address, or you have said why you are building a single file.
 
 ## 4. Build
 
@@ -61,7 +61,7 @@ Short version: open the tool and look. Shuffle twelve times in every format, exp
 
 Tell the user:
 
-- where the tool is, how to open it, and how to share it: send the file, or put it on any static host
+- where the tool is, how to open it, and how to share it: a Toolcraft build goes on any static host, a single HTML file can also be emailed
 - what it makes, in one sentence
 - the provisional rules, for the brand's owner to confirm
 - what you couldn't check, and any font whose licence may not allow embedding

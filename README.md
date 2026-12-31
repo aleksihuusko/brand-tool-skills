@@ -4,6 +4,8 @@ Agent skills for building **brand tools**: small web apps that let a team make o
 
 They use the open `SKILL.md` format and don't depend on any service.
 
+Tools are built on [Toolcraft](https://www.npmjs.com/package/@pixel-point/toolcraft), an open-source starter app, which needs Node.js and a terminal. Without those, the skill builds a single HTML file instead.
+
 ## The flow
 
 ```
@@ -21,6 +23,14 @@ Start with `build-a-brand-tool`. It calls the others when it needs them. Each on
 | `review-brand-tool` | Judge real exports on two axes: Brand and Job | A contact sheet and a list of findings |
 
 ## Install
+
+```bash
+npx skills add aleksihuusko/brand-tool-skills
+```
+
+Pick all four skills when asked. Add `-g` to have them in every project. This needs Node.js and works with Claude Code, Codex, Cursor and other agents.
+
+To install by hand:
 
 | Agent | How |
 |---|---|

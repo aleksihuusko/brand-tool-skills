@@ -96,6 +96,8 @@ async function finish(items) {
 
 await mkdir(path.join(out, "exports"), { recursive: true });
 await page.goto(url);
+// App bundles can add the handle a moment after the page has loaded.
+await page.waitForFunction(() => window.brandTool, null, { timeout: 10_000 }).catch(() => {});
 
 const tool = await page.evaluate(async () => {
   const handle = window.brandTool;

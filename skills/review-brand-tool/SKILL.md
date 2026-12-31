@@ -17,7 +17,7 @@ Find the tool, its `BRAND.md` and `TOOL.md`, and the approved pieces they name. 
 
 A **contact sheet** shows many exports on one page, so that a weak result stands out.
 
-With a terminal, and a tool that has the `window.brandTool` test handle, run this from a folder where Playwright is installed:
+With a terminal, and a tool that has the `window.brandTool` test handle, run this from a folder where Playwright is installed, which includes any Toolcraft app. Give a Toolcraft app's running address, not its `index.html`:
 
 ```bash
 node <this skill's folder>/scripts/contact-sheet.mjs <tool.html or URL> --out <folder> --seeds 12
@@ -49,7 +49,7 @@ If you can run subagents, give each axis to its own, in parallel, with the conta
 - Do the longest, shortest, empty and wrong inputs all end well?
 - Are exports sharp, correctly sized and sensibly named?
 - Is anything in the brief missing, or in the tool but not the brief?
-- Does it work from disk, offline, in more than one browser, and by keyboard?
+- Does it work in more than one browser and by keyboard? If it is a single HTML file, does it also work from disk and offline?
 
 ## 4. Report
 

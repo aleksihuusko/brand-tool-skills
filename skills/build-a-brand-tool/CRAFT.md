@@ -13,7 +13,7 @@ Reference for drawing, export and testing in a brand tool.
 
 ## Opening from disk
 
-On `file://`, `fetch` of local files and external module scripts fail, and so do decoder files loaded at run time. Put everything inline, and decompress models at build time. Escape `</script` inside inlined code.
+For a tool built as a single HTML file. On `file://`, `fetch` of local files and external module scripts fail, and so do decoder files loaded at run time. Put everything inline, and decompress models at build time. Escape `</script` inside inlined code.
 
 ## Text
 
