@@ -1,5 +1,7 @@
 # brand-tool-skills
 
+![A dark poster with the words “brand-tool-skills” and “Give every brand its own tools.” Below them, artwork for many invented brands rises in arcs: pottery, woven cloth, cyanotype plants, star trails, paper maps and striped fabric.](assets/poster.png)
+
 Agent skills for building **brand tools**: small web apps that let a team make one kind of on-brand asset themselves, such as share images, patterns or badges.
 
 They use the open `SKILL.md` format and don't depend on any service.
